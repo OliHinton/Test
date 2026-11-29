@@ -22,7 +22,7 @@ The app follows Model–View–ViewModel (MVVM), which keeps each layer separate
 
 Layers
 
-Model. SwiftData @Model classes, such as Contact, define the persisted data.
+Model. SwiftData @Model classes, such as SavedContact and FavouriteUser, define the persisted data.
 
 
 View. SwiftUI views stay lightweight and declarative. They render state and forward user intents to the ViewModel, with no business logic.
