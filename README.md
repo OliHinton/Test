@@ -1,4 +1,5 @@
 Contacts
+
 A modern, native iOS contacts app built with SwiftUI and SwiftData, designed around the MVVM architecture and Swift's structured concurrency model. It's backed by a thorough test suite focused on stability and reliability.
 
 Features
