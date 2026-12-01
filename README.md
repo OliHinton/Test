@@ -28,4 +28,4 @@ Model. SwiftData @Model classes, such as SavedContact and FavouriteUser, define 
 View. SwiftUI views stay lightweight and declarative. They render state and forward user intents to the ViewModel, with no business logic.
 ViewModel. @Observable, @MainActor classes hold the UI state, validate input and coordinate async work.
 
-Service / Repository. This layer wraps SwiftData behind a protocol, so ViewModels can be tested with mocks or an in-memory store.
+Service This layer wraps SwiftData behind a protocol, so ViewModels can be tested with mocks or an in-memory store.
